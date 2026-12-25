@@ -86,29 +86,27 @@ graph LR
 
 ---
 
-## FEATURED_PROJECT: Invar
+## FEATURED_PROJECT: GemmaX ChatCore
 
-**Fact Checker for AI Answers: Shows What Is Right, What Is Wrong, and the Proof**
+**Multimodal Framework for Advanced AI Inference & Experimentation**
 
 ```mermaid
 graph LR
-    A([AI Answer]) --> B[Invar]
+    A([User]) --> B[GemmaX ChatCore]
 
-    B --> C[Names & Places]
-    B --> D[Years & Figures]
-    B --> E[Sources & Your Data]
+    B --> C[Text Chat]
+    B --> D[Image Understanding]
+    B --> E[Function Calling]
 
-    C --> F{Fixed Rules}
+    C --> F{Inference Engine}
     D --> F
     E --> F
 
-    F --> G[Confirmed]
-    F --> H[Wrong]
-    F --> I[Can't Confirm]
+    F --> G[Cloud Models]
+    F --> H[Local Models]
 
-    G --> J([Answer With Proof])
-    H --> J
-    I --> J
+    G --> I([AI Response])
+    H --> I
 
     style B fill:#1a1a1a,stroke:#00F2FF,color:#fff
     style F fill:#1a1a1a,stroke:#00F2FF,color:#fff
@@ -116,11 +114,13 @@ graph LR
 
 ### Technical Implementation Details
 
-- **No AI as Judge:** Every fact is compared with Wikidata, Wikipedia, research registries, your own data or arithmetic, never with another AI's opinion.
-- **Proof for Each Fact:** Wrong values are crossed out with the recorded value beside them and the source named.
-- **Silence Over Guessing:** When nothing proves a fact, Invar says that it can't confirm it.
+- **Hybrid Inference:** Supports both cloud-hosted and local model execution through a unified workflow.
+- **Multimodal Interaction:** Processes text prompts and image inputs within a single conversational interface.
+- **Conversation Memory:** Maintains chat history to enable context-aware multi-turn interactions.
 
-**TECHNOLOGIES:** `Python` `FastAPI` `Wikidata` `Wikipedia` `Ollama`
+**TECHNOLOGIES:** `Python` `Gemma` `JAX` `Keras Hub` `Google GenAI API`
+
+[**Source Repository →**](https://github.com/jibitesh-auth/GemmaX_ChatCore_Ankita_Jibitesh)
 
 ---
 
